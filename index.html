@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="声笺 AI 1.0.1 产品需求文档：录音、音频和视频转结构化 AI 笔记。">
+<title>声笺 AI · 1.0.1 产品需求文档</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand">
+    <div class="brand-logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 10v4M9 7v10M13 5v14M17 8v8M21 10v4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+    <div><b>声笺 AI</b><small>产品需求文档</small></div>
+  </div>
+  <nav id="sideNav" aria-label="文档目录"></nav>
+  <div class="side-foot">V1.0.1 · 2026-11-24<br>本地优先 · 可配置 AI</div>
+</aside>
+<main>
+  <header class="hero" id="overview">
+    <div class="eyebrow">SHENGJIAN AI · PRODUCT REQUIREMENTS</div>
+    <h1>声笺 AI · 1.0.1 产品需求文档</h1>
+    <p class="lead">把录音、音频和视频转换成可检索、可编辑、可导出的结构化 AI 笔记。</p>
+    <div class="pills"><span class="pill">Android / iOS</span><span class="pill">本地优先</span><span class="pill">AI 转写</span><span class="pill">发言人区分</span><span class="pill">1.0.1 + 2</span></div>
+    <div class="meta">状态：评审中　|　更新日期：2026-11-24　|　负责人：产品 / 客户端 / AI 研发</div>
+  </header>
+  <section class="intro" id="summary">
+    <h2>执行摘要</h2>
+    <p>声笺 AI 面向需要频繁处理会议、访谈、课程和灵感语音的用户。产品将录音或本地媒体转换为结构化笔记，降低整理成本，并保持“媒体源文件—逐字稿—摘要—行动项”的完整链路。</p>
+    <div class="note"><b>1.0.1 版本目标：</b>补齐说话人识别与命名、笔记空状态直达上传、笔记排序，以及按参考样式统一设置页文案和格式。设置页保留原有浅色视觉风格。</div>
+    <div class="grid-2" id="summaryCards"></div>
+  </section>
+  <div id="content"></div>
+  <footer>声笺 AI 1.0.1 · 页面截图均为 1080 × 2340 · 更新于 2026-11-24</footer>
+</main>
+<dialog id="imageDialog"><button type="button" aria-label="关闭图片预览" onclick="this.closest('dialog').close()">×</button><img id="dialogImage" alt=""></dialog>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
