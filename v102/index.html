@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="声笺 AI 1.0.2 产品需求文档：Blue Theme 全量 27 个界面与交互规范。">
+<title>声笺 AI · 1.0.2 产品需求文档</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand">
+    <div class="brand-logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 10v4M9 7v10M13 5v14M17 8v8M21 10v4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+    <div><b>声笺 AI</b><small>产品需求文档 · 1.0.2</small></div>
+  </div>
+  <nav id="sideNav" aria-label="文档目录"></nav>
+  <div class="side-foot">V1.0.2 · 2026-11-30<br>Blue Theme · 27 个界面状态<br>本地优先 · 可配置 AI</div>
+</aside>
+<main>
+  <header class="hero" id="overview">
+    <div class="eyebrow">SHENGJIAN AI · PRODUCT REQUIREMENTS · V1.0.2</div>
+    <h1>声笺 AI · 1.0.2 产品需求文档</h1>
+    <p class="lead">Blue Theme 视觉与交互改版：把录音、音频和视频转换成可检索、可编辑、可导出的结构化 AI 笔记，并为 27 个界面状态定义完整的进入、操作、反馈与返回逻辑。</p>
+    <div class="pills"><span class="pill">Android / iOS</span><span class="pill alt">Blue Theme</span><span class="pill">27 个界面状态</span><span class="pill">3 种输入</span><span class="pill">每日 2 次免费</span><span class="pill">本地优先</span></div>
+    <div class="meta">状态：评审中　|　更新日期：2026-11-30　|　负责人：产品 / 设计 / 客户端 / AI 研发　|　原型：本地预览 build</div>
+  </header>
+  <section class="intro" id="summary">
+    <h2>执行摘要</h2>
+    <p>1.0.2 在不改变“媒体源文件—逐字稿—摘要—行动项”核心链路的前提下，完成蓝色视觉体系与全量页面交互规范。所有页面以本地原型 <code>http://127.0.0.1:8088/?v=9</code> 的 27 个界面为准；本文逐页给出交互流程、状态反馈、验收条件与边界。</p>
+    <div class="note"><b>本版目标：</b>统一 Blue Theme 设计语言，补齐首页 / 笔记库 / 详情 / 转写 / 录音 / 处理 / 设置 / 反馈的交互闭环，并明确导航、弹层、异常与权限规则，使设计、前端与测试可以使用同一份验收标准。</div>
+    <div class="grid-3" id="summaryCards"></div>
+    <div class="note ok"><b>原型说明：</b>截图取自本地 Blue Theme 英文预览版（1170 × 2532，3×），用于确认布局与状态；中文文案以附录《文案对照表》为准，正式版本按语言设置切换。</div>
+  </section>
+  <div id="content"></div>
+  <footer>声笺 AI 1.0.2 · 27 个界面状态 · 截图 1170 × 2532 · 更新于 2026-11-30</footer>
+</main>
+<dialog id="imageDialog"><button type="button" aria-label="关闭图片预览" onclick="this.closest('dialog').close()">×</button><img id="dialogImage" alt=""></dialog>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
