@@ -186,7 +186,7 @@ window.PRD = {
         <div class="table-wrap"><table><thead><tr><th>起点</th><th>动作</th><th>目标</th><th>返回行为</th><th>状态保持</th></tr></thead><tbody>
           <tr><td>启动页</td><td>初始化完成</td><td>Home</td><td>不可返回启动页</td><td>默认 Home，清空临时弹层</td></tr>
           <tr><td>Home</td><td>点击 View all</td><td>Mine</td><td>底部 Tab 切换，非返回</td><td>Mine 保留上次筛选与滚动</td></tr>
-          <tr><td>Home</td><td>点击搜索框</td><td>Mine（搜索聚焦）</td><td>键盘返回先收键盘</td><td>Mine 搜索词为空，光标聚焦</td></tr>
+          <tr><td>Home</td><td>点击搜索框</td><td>首页内联搜索（拉起键盘）</td><td>键盘返回先收键盘</td><td>停留 Home，搜索词与滚动保留</td></tr>
           <tr><td>Home / Mine</td><td>点击笔记卡片</td><td>详情</td><td>返回原 Tab</td><td>滚动位置、筛选、搜索、排序全部保留</td></tr>
           <tr><td>Home / Mine</td><td>点击设置</td><td>设置</td><td>返回原 Tab</td><td>Tab 状态不变</td></tr>
           <tr><td>设置</td><td>点击语言 / 反馈 / 条款 / 隐私 / 关于</td><td>对应面板</td><td>返回设置</td><td>设置页滚动位置保留</td></tr>
@@ -299,7 +299,8 @@ window.PRD = {
       summary:'Home 展示品牌头、搜索入口、最近笔记与常驻 Add note 主按钮，底部为 Home / Mine 两个 Tab。空状态只保留引导卡，不显示 View all。',
       steps:[
         '进入 Home 读取本地笔记，按创建时间倒序取最近 4 条，使用紧凑卡片展示标题、日期、时长、来源与状态。',
-        '点击笔记卡片进入详情；点击 View all 切换到 Mine 并展示全部笔记；点击搜索框切换到 Mine 并自动聚焦搜索。',
+        '点击笔记卡片进入详情；点击 View all 切换到 Mine 并展示全部笔记；点击首页搜索框在当前位置拉起键盘输入，不跳转 Mine。',
+        '输入关键词时实时过滤全部笔记（标题 / 摘要 / 来源）；无匹配显示搜索空态，点击清除按钮恢复最近笔记。',
         '点击右上角设置图标进入设置页；点击底部 Add note 或悬浮主按钮打开添加笔记弹层。',
         '点击底部 Mine 切换到笔记库；再次点击当前 Tab，列表滚动到顶部。'
       ],
@@ -308,6 +309,8 @@ window.PRD = {
         '空状态文案固定为“Record a voice note or import audio / video to create your first AI note”，不在首页再放第二个创建按钮，避免重复入口。',
         'Add note 固定悬浮在底部导航上方 16 px，列表滚动时位置不变，始终可一次点击打开弹层。',
         '首页卡片为只读摘要，不提供滑动删除、长按菜单等隐藏操作；所有管理操作进入详情后的更多菜单。',
+        '首页搜索框为内联输入：点击即聚焦并拉起键盘，输入时实时过滤全部笔记，不使用搜索框跳转 Mine。',
+        '搜索键盘弹出时隐藏 Add note 主按钮，避免遮挡；清空关键词后恢复最近 4 条与主按钮。',
         '切换 Tab 必须保留 Mine 的滚动、搜索词、来源筛选与排序；返回 Home 时保留 Home 滚动位置。',
         '底部导航仅两项：Home（首页图标）与 Mine（文档图标）；选中态为 #1D4ED8，未选中为 #94A3B8。'
       ],
@@ -986,6 +989,7 @@ window.PRD = {
       </div>`}
   ]
 };
+
 
 
 
